@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.jpg.jpeg" alt="Saad Ali Anjum" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Saad Ali Anjum">Saad Ali Anjum</h1>
+
+          <p class="title">Web, Networking & AI</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:saadalianjum004@gmail.com" class="contact-link">saadalianjum004@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+12133522795" class="contact-link">+923425450992 </a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="1982-06-23">July 24,2004</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Vill.Dehri Sagyam P\O Doongi Dist.Kotli Azad Kashmir</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+       <p>
+            I am Saad Ali Anjum, a dedicated BS Computer Science student specializing in full-stack web development, computer networking, network security, and Generative AI systems. Alongside building responsive web applications and working in Linux environments, I actively design intelligent workflows using Prompt Engineering and Retrieval-Augmented Generation (RAG) to make AI solutions accurate, context-aware, and reliable.
+          </p>
+
+          <p>
+            Through my academic coursework and hands-on technical projects, I focus on bridging modern software development with secure network architectures and practical AI engineering. My goal is to build scalable, well-protected digital solutions while continuously advancing my expertise across cloud-ready web technologies, Linux administration, cybersecurity, and applied Generative AI.
+          </p>
+        </section>
+
+
+      <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web Development</h4>
+
+                <p class="service-item-text">
+                  Building responsive, structured, and user-focused web applications using clean HTML, CSS, JavaScript, and modern workflows.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="Networking icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Networking & Security</h4>
+
+                <p class="service-item-text">
+                  Designing and securing computer networks, configuring routing/switching protocols, and implementing network security fundamentals.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="Generative AI icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Generative AI & RAG</h4>
+
+                <p class="service-item-text">
+                  Developing context-aware AI solutions using Prompt Engineering and Retrieval-Augmented Generation (RAG) workflows.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="Cybersecurity and Linux icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Cybersecurity & Linux</h4>
+
+                <p class="service-item-text">
+                  Working in Linux environments, applying system hardening practices, and protecting web and network infrastructures.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+     <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">University of Kotli Azad Kashmir — Department of CS & IT</h4>
+
+              <span>2022 — 2026</span>
+
+              <p class="timeline-text">
+                Bachelor of Science in Computer Science (BSCS). Focused on Full-Stack Web Development, Computer Networks, Network Security, Linux Systems, and Applied Generative AI.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Leads College — FSc Pre-Engineering</h4>
+
+              <span>2020 — 2022</span>
+
+              <p class="timeline-text">
+                Completed Higher Secondary Education in Pre-Engineering with a strong analytical foundation in Mathematics and Physics.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experience & Key Projects</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Web Development Intern — EMT Skills & Solutions Software House</h4>
+
+              <span>Aug 2026 — Oct 2026</span>
+
+              <p class="timeline-text">
+                Built and maintained responsive websites and web applications using HTML, CSS, JavaScript, Node.js, and databases, while troubleshooting and resolving functional issues during testing.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Roomify 3D — Interactive Furniture & Room Design Platform (FYP)</h4>
+
+              <span>2025 — 2026</span>
+
+              <p class="timeline-text">
+                Developed an interactive 3D e-commerce web platform where users can sign in, input custom room dimensions, visualize and arrange furniture in a live 3D room environment, and place orders seamlessly with Cash on Delivery (COD).
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="ribbon-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Certifications</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Connect and Protect: Networks and Network Security — Google (Coursera)</h4>
+
+              <span>Nov 2026</span>
+
+              <p class="timeline-text">
+                Covered network architectures, protocols, routing fundamentals, firewalls, VPNs, and securing network infrastructures against common threats.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Foundations of Cybersecurity — Google (Coursera)</h4>
+
+              <span>Nov 2026</span>
+
+              <p class="timeline-text">
+                Gained core knowledge of security frameworks, risk management, threat landscapes, incident response, and security ethics.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Advanced Commands in Linux — Coursera Project Network</h4>
+
+              <span>Nov 2026</span>
+
+              <p class="timeline-text">
+                Hands-on command-line administration, file permissions, process management, text processing, and shell operations in Linux.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Web Development (HTML, CSS, JS, Node.js)</h5>
+                <data value="85">85%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Generative AI, RAG & Prompt Engineering</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Networking & Network Security</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Cybersecurity Fundamentals</h5>
+                <data value="70">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Linux Command Line & Administration</h5>
+                <data value="65">65%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 65%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+     <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web development</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>AI & RAG</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Networking & Security</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web development</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>AI & RAG</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Networking & Security</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://github.com/saadalianjum00" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-1.jpg" alt="Roomify 3D" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Roomify 3D — Interactive Furniture & Room Designer</h3>
+
+                <p class="project-category">Web development</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="ai & rag">
+              <a href="https://github.com/saadalianjum00" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-2.png" alt="RAG Knowledge Assistant" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Context-Aware RAG Knowledge Assistant</h3>
+
+                <p class="project-category">AI & RAG</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="networking & security">
+              <a href="https://github.com/saadalianjum00" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-3.jpg" alt="Network Security Lab" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Enterprise Network Topology & Firewall Lab</h3>
+
+                <p class="project-category">Networking & Security</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web development">
+              <a href="https://github.com/saadalianjum00" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-4.png" alt="Responsive Web Applications" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Full-Stack Web Applications (Internship Work)</h3>
+
+                <p class="project-category">Web development</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+      <!--
+        - #BLOG
+      -->
+
+      <article class="blog" data-page="blog">
+
+        <header>
+          <h2 class="h2 article-title">Blog</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-5.jpg" alt="Roomify 3D Architecture" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">3D & E-Commerce</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-10-18">Oct 18, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Architecting Roomify 3D: Custom Room Dimensions & Live Furniture</h3>
+
+                  <p class="blog-text">
+                    A deep dive into building an interactive furniture store where authenticated users define custom room measurements, preview 3D furniture in real time before buying, and complete orders smoothly with Cash on Delivery (COD).
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-2.jpg" alt="RAG and Prompt Engineering" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Generative AI</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-11-20">Nov 20, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Production-Minded RAG & Prompt Engineering Patterns</h3>
+
+                  <p class="blog-text">
+                    Practical engineering notes on semantic chunking, relevant context retrieval, strict system instructions, and fallback handling so LLM answers stay grounded in verified sources instead of guessing.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-3.jpg" alt="Networks and Network Security" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Networking & Security</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-11-17">Nov 17, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Securing Connected Systems: Routing, Firewalls & Threat Defense</h3>
+
+                  <p class="blog-text">
+                    Structured breakdown of IP addressing, routing paths, perimeter firewalls, VPN concepts, and defense-in-depth practices to reduce exposure across enterprise and web environments.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-4.jpg" alt="Linux Administration" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Linux & Systems</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-11-16">Nov 16, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Linux CLI Mastery: Permissions, Processes & System Workflows</h3>
+
+                  <p class="blog-text">
+                    Hands-on guide to navigating Linux shells efficiently—managing file ownership and permissions, inspecting running processes, filtering logs, and automating routine development tasks.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-6.jpg" alt="Full-Stack Web Engineering" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Web Engineering</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-10-05">Oct 05, 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">From Internship to Production: Responsive UI, Node.js & QA</h3>
+
+                  <p class="blog-text">
+                    Lessons from building responsive web interfaces, connecting Node.js services with databases, and systematically identifying, reproducing, and resolving bugs during testing cycles.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+     <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://maps.google.com/maps?q=Kotli,%20Azad%20Kashmir&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              width="400" height="300" loading="lazy" title="Location Map - Kotli, Azad Kashmir"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Get In Touch</h3>
+
+          <form action="mailto:saadalianjum004@gmail.com?subject=Portfolio%20Inquiry" method="post" enctype="text/plain" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="Full Name" class="form-input" placeholder="Full name" required data-form-input>
+
+              <input type="email" name="Email Address" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+
+            <textarea name="Message" class="form-input" placeholder="Write your message here..." required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
